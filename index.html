@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manus Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Manus Fashion</div>
+            <div class="controls">
+                <select id="language-selector">
+                    <option value="pt">Português</option>
+                    <option value="es">Español</option>
+                    <option value="en">English</option>
+                </select>
+                <button id="theme-toggle" aria-label="Alternar Tema">🌓</button>
+                <div class="cart-icon">
+                    🛒 <span id="cart-count">0</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1 data-i18n="hero-title">Nova Coleção 2026</h1>
+            <p data-i18n="hero-subtitle">Estilo e conforto para todas as ocasiões.</p>
+        </section>
+
+        <section id="products" class="product-grid">
+            <div class="product-card" data-id="1">
+                <div class="product-image">👕</div>
+                <h3 data-i18n="prod1-name">Camiseta Casual</h3>
+                <p class="price">R$ 59,90</p>
+                <button class="add-to-cart" data-i18n="add-to-cart">Adicionar ao Carrinho</button>
+            </div>
+            <div class="product-card" data-id="2">
+                <div class="product-image">👗</div>
+                <h3 data-i18n="prod2-name">Vestido de Verão</h3>
+                <p class="price">R$ 129,90</p>
+                <button class="add-to-cart" data-i18n="add-to-cart">Adicionar ao Carrinho</button>
+            </div>
+            <div class="product-card" data-id="3">
+                <div class="product-image">👖</div>
+                <h3 data-i18n="prod3-name">Calça Jeans Slim</h3>
+                <p class="price">R$ 149,90</p>
+                <button class="add-to-cart" data-i18n="add-to-cart">Adicionar ao Carrinho</button>
+            </div>
+            <div class="product-card" data-id="4">
+                <div class="product-image">🧥</div>
+                <h3 data-i18n="prod4-name">Jaqueta de Couro</h3>
+                <p class="price">R$ 299,90</p>
+                <button class="add-to-cart" data-i18n="add-to-cart">Adicionar ao Carrinho</button>
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 data-i18n="cart-title">Seu Carrinho</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <span data-i18n="total">Total</span>: <span id="total-price">R$ 0,00</span>
+            </div>
+            <button id="checkout-btn" data-i18n="checkout">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Manus Fashion. <span data-i18n="footer-rights">Todos os direitos reservados.</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
